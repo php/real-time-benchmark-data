@@ -1,0 +1,17 @@
+Test name	Test warmup	Test iterations	Test requests	PHP	PHP Commit hash	PHP Commit URL	PHP JIT	PHP ZTS	Min	Max	Std dev	Rel std dev %	Mean	Mean diff %	Median	Median diff %	Skewness	Z-stat	P-value	Memory usage
+Laravel 12.11.0 demo app	50	50	100	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.39394	0.39651	0.00069	0.17553	0.39469	0.00	0.39440	0.00	1.634	0.000	1.000	26.26
+Laravel 12.11.0 demo app	50	50	100	PHP - previous master	b298182afd	https://github.com/php/php-src/commit/b298182afd	0	0	0.37954	0.38091	0.00028	0.07293	0.38009	-3.70	0.38003	-3.65	0.900	8.614	0.000	26.27
+Laravel 12.11.0 demo app	50	50	100	PHP - master	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	0	0	0.37820	0.37969	0.00034	0.08855	0.37880	-4.03	0.37874	-3.97	0.502	8.614	0.000	26.21
+Laravel 12.11.0 demo app	50	50	100	PHP - master (JIT)	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	1	0	0.34794	0.34888	0.00022	0.06361	0.34833	-11.74	0.34831	-11.69	0.703	8.614	0.000	26.28
+Symfony 2.8.0 demo app	50	50	100	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.67219	0.68754	0.00368	0.54578	0.67460	0.00	0.67310	0.00	2.348	0.000	1.000	26.87
+Symfony 2.8.0 demo app	50	50	100	PHP - previous master	b298182afd	https://github.com/php/php-src/commit/b298182afd	0	0	0.67426	0.67674	0.00049	0.07310	0.67477	0.03	0.67467	0.23	2.172	-5.415	0.000	26.43
+Symfony 2.8.0 demo app	50	50	100	PHP - master	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	0	0	0.67619	0.68002	0.00071	0.10481	0.67681	0.33	0.67656	0.52	2.927	-5.891	0.000	26.42
+Symfony 2.8.0 demo app	50	50	100	PHP - master (JIT)	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	1	0	0.64922	0.65545	0.00125	0.19230	0.65007	-3.64	0.64965	-3.48	2.881	8.614	0.000	26.38
+Wordpress 6.9 main page	20	50	20	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.58748	0.59127	0.00097	0.16476	0.58914	0.00	0.58899	0.00	0.352	0.000	1.000	26.80
+Wordpress 6.9 main page	20	50	20	PHP - previous master	b298182afd	https://github.com/php/php-src/commit/b298182afd	0	0	0.58636	0.58903	0.00056	0.09475	0.58712	-0.34	0.58693	-0.35	1.791	8.062	0.000	26.41
+Wordpress 6.9 main page	20	50	20	PHP - master	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	0	0	0.58600	0.58920	0.00072	0.12235	0.58692	-0.38	0.58678	-0.38	1.601	7.938	0.000	26.40
+Wordpress 6.9 main page	20	50	20	PHP - master (JIT)	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	1	0	0.51574	0.51828	0.00048	0.09217	0.51653	-12.32	0.51639	-12.33	1.951	8.614	0.000	26.41
+bench.php	20	50	2	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.44345	0.44627	0.00062	0.13972	0.44455	0.00	0.44449	0.00	0.837	0.000	1.000	26.82
+bench.php	20	50	2	PHP - previous master	b298182afd	https://github.com/php/php-src/commit/b298182afd	0	0	0.44878	0.49134	0.00580	1.28462	0.45147	1.56	0.45067	1.39	6.896	-8.614	0.000	26.42
+bench.php	20	50	2	PHP - master	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	0	0	0.44681	0.44983	0.00073	0.16345	0.44839	0.87	0.44828	0.85	-0.002	-8.614	0.000	26.41
+bench.php	20	50	2	PHP - master (JIT)	640a2bf6d2	https://github.com/php/php-src/commit/640a2bf6d2	1	0	0.14390	0.14526	0.00027	0.18626	0.14434	-67.53	0.14426	-67.54	1.255	8.614	0.000	26.42
