@@ -6138,3 +6138,23 @@ bench.php	20	50	2	PHP - previous master	4a61f3a85b	https://github.com/php/php-sr
 bench.php	20	50	2	PHP - master	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	0	0	0.44695	0.45024	0.00073	0.16391	0.44830	0.80	0.44837	0.86	0.401	-8.393	0.000	26.38
 bench.php	20	50	2	PHP - master (JIT)	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	1	0	0.14289	0.14374	0.00023	0.16241	0.14334	-67.77	0.14339	-67.74	-0.438	8.614	0.000	26.38
 
+URI	ID	Name	Environment	Runner	Binary layout strategy	Instance type	Architecture	CPU	CPU cores	CPU frequency	RAM	Kernel	OS	GCC	Dedicated instance	Deeper C-states	Turbo boost	Hyper-threading	Time
+2026/2026_12_27_00_46_57_1_aws_x86_64_c6id.metal	aws_x86_64_c6id.metal	AWS x86_64 (c6id.metal)	aws	host		c6id.metal	x86_64	Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz	64	2900	251	6.18.56-125.164.amzn2023.x86_64	Amazon Linux 2023.12.20261026	14.2.1	0	0	0	0	2026-12-27 00:46:57
+Test name	Test warmup	Test iterations	Test requests	PHP	PHP Commit hash	PHP Commit URL	PHP JIT	PHP ZTS	Min	Max	Std dev	Rel std dev %	Mean	Mean diff %	Median	Median diff %	Skewness	Z-stat	P-value	Memory usage
+Laravel 12.11.0 demo app	50	50	100	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.39366	0.39583	0.00031	0.07855	0.39407	0.00	0.39401	0.00	3.985	0.000	1.000	26.26
+Laravel 12.11.0 demo app	50	50	100	PHP - previous master	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	0	0	0.37783	0.37922	0.00032	0.08384	0.37831	-4.00	0.37829	-3.99	0.520	8.614	0.000	26.23
+Laravel 12.11.0 demo app	50	50	100	PHP - master	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	0	0	0.37964	0.38074	0.00026	0.06924	0.38010	-3.54	0.38009	-3.53	0.571	8.614	0.000	26.24
+Laravel 12.11.0 demo app	50	50	100	PHP - master (JIT)	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	1	0	0.35050	0.35175	0.00032	0.09020	0.35107	-10.91	0.35104	-10.90	0.291	8.614	0.000	26.31
+Symfony 2.8.0 demo app	50	50	100	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.67126	0.67317	0.00042	0.06230	0.67213	0.00	0.67209	0.00	0.370	0.000	1.000	26.87
+Symfony 2.8.0 demo app	50	50	100	PHP - previous master	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	0	0	0.67229	0.67567	0.00067	0.10003	0.67312	0.15	0.67290	0.12	2.168	-7.514	0.000	26.39
+Symfony 2.8.0 demo app	50	50	100	PHP - master	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	0	0	0.67334	0.67622	0.00047	0.06983	0.67389	0.26	0.67380	0.25	2.780	-8.614	0.000	26.38
+Symfony 2.8.0 demo app	50	50	100	PHP - master (JIT)	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	1	0	0.64510	0.65065	0.00076	0.11782	0.64586	-3.91	0.64573	-3.92	5.337	8.614	0.000	26.33
+Wordpress 6.9 main page	20	50	20	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.58733	0.59071	0.00086	0.14562	0.58885	0.00	0.58880	0.00	0.245	0.000	1.000	26.80
+Wordpress 6.9 main page	20	50	20	PHP - previous master	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	0	0	0.58567	0.59182	0.00098	0.16775	0.58654	-0.39	0.58626	-0.43	3.631	7.931	0.000	26.29
+Wordpress 6.9 main page	20	50	20	PHP - master	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	0	0	0.58607	0.58965	0.00078	0.13258	0.58726	-0.27	0.58709	-0.29	1.704	7.166	0.000	26.35
+Wordpress 6.9 main page	20	50	20	PHP - master (JIT)	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	1	0	0.51498	0.52399	0.00127	0.24652	0.51574	-12.42	0.51551	-12.45	5.802	8.614	0.000	26.36
+bench.php	20	50	2	PHP - baseline@d5f6e56	d5f6e56610	https://github.com/php/php-src/commit/d5f6e56610	0	0	0.44327	0.44620	0.00068	0.15208	0.44467	0.00	0.44465	0.00	0.264	0.000	1.000	26.80
+bench.php	20	50	2	PHP - previous master	4760e126ca	https://github.com/php/php-src/commit/4760e126ca	0	0	0.44642	0.44989	0.00082	0.18238	0.44809	0.77	0.44810	0.78	0.211	-8.614	0.000	26.29
+bench.php	20	50	2	PHP - master	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	0	0	0.44712	0.44993	0.00067	0.14983	0.44844	0.85	0.44840	0.85	0.129	-8.614	0.000	26.35
+bench.php	20	50	2	PHP - master (JIT)	2e561f652c	https://github.com/php/php-src/commit/2e561f652c	1	0	0.14269	0.14446	0.00031	0.21945	0.14330	-67.77	0.14328	-67.78	1.112	8.614	0.000	26.36
+
